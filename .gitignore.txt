@@ -1,0 +1,52 @@
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Your project directories (CRITICAL - don't upload images!)
+input_dir/*
+output_dir/*
+!input_dir/.gitkeep  # Keeps directory structure
+!output_dir/.gitkeep # Keeps directory structure
+
+# Environment variables (NEVER upload passwords/API keys)
+.env
+.env.local
+.env.*.local
+secrets.py
+config.ini
+credentials.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.save
+
+
+# Virtual environment
+venv/
+ENV/
